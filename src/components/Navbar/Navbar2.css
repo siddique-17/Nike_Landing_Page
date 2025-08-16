@@ -1,0 +1,48 @@
+
+.navbar-container {
+    width: 100%;
+    background-color: white;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+  }
+  .navbar-2{
+    position: fixed
+  }
+
+  .header {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 20px;
+  }
+  
+  
+  .header h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+  }
+  
+ 
+  .subcategories {
+    display: flex;
+    gap: 20px;
+   
+    margin-left: 60vh;
+  }
+  
+  .subcategories a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: black;
+    
+    transition: color 0.3s ease;
+  }
+  
+  .subcategories a:hover {
+    color: gray;
+  }
+  

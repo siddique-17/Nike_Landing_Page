@@ -1,0 +1,144 @@
+.footer {
+    padding: 40px 40px 20px;
+    background-color: #fff;
+    color: #707072;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    position: relative;
+    top: 20vh;
+  }
+  
+  .footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+  
+  .footer-section h3 {
+    color: #111;
+    font-size: 14px;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-section li {
+    margin-bottom: 12px;
+  }
+  
+  .footer-section a {
+    color: #707072;
+    text-decoration: none;
+    font-size: 12px;
+    transition: color 0.2s ease;
+  }
+  
+  .footer-section a:hover {
+    color: #111;
+  }
+  
+  .location-selector {
+    justify-self: end;
+  }
+  
+  .location-link {
+    display: flex;
+    align-items: center;
+    color: #111;
+    text-decoration: none;
+    font-size: 12px;
+  }
+  
+  .globe-icon {
+    margin-right: 8px;
+  }
+  
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid #e5e5e5;
+  }
+  
+  .copyright {
+    font-size: 12px;
+  }
+  
+  .footer-links {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+  }
+  
+  .footer-links a {
+    color: #707072;
+    text-decoration: none;
+    font-size: 12px;
+    transition: color 0.2s ease;
+  }
+  
+  .footer-links a:hover {
+    color: #111;
+  }
+  
+  .guides-button {
+    background: none;
+    border: none;
+    color: #707072;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 0;
+    transition: color 0.2s ease;
+  }
+  
+  .guides-button:hover {
+    color: #111;
+  }
+  
+  @media (max-width: 1024px) {
+    .footer-container {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .location-selector {
+      grid-column: 3;
+      justify-self: start;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .footer-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .location-selector {
+      grid-column: auto;
+    }
+    
+    .footer-bottom {
+      flex-direction: column;
+      gap: 20px;
+      text-align: center;
+    }
+    
+    .footer-links {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .footer-container {
+      grid-template-columns: 1fr;
+    }
+    
+    .footer {
+      padding: 20px;
+    }
+  }
